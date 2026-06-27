@@ -7,7 +7,8 @@ from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import StatesGroup, State
 
 # 1. Инициализация бота (замените на свой токен)
-TOKEN = "ВАШ_ТОКЕН_БОТА"
+import os
+TOKEN = os.getenv("BOT_TOKEN")
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
 
